@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nisha | Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#" class="logo">Nisha<span>.</span></a>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hi, I'm <span>Nisha</span></h1>
+
+        <h2>Frontend Developer</h2>
+
+        <p class="description">
+            I create modern, responsive and user-friendly
+            websites using HTML, CSS and JavaScript.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn">View Projects</a>
+            <a href="#contact" class="btn outline">Contact Me</a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <div class="image-circle">
+            <img src="photo.jpg" alt="Nisha">
+        </div>
+    </div>
+</section>
+
+<section class="about section" id="about">
+    <p class="small-title">GET TO KNOW ME</p>
+    <h2 class="section-heading">About <span>Me</span></h2>
+
+    <p class="about-text">
+        I am a passionate web development learner who enjoys
+        creating beautiful and functional websites. I love
+        learning new technologies and turning ideas into reality.
+        My goal is to grow as a developer and build meaningful
+        digital experiences.
+    </p>
+</section>
+
+<section class="skills section" id="skills">
+    <p class="small-title">WHAT I KNOW</p>
+    <h2 class="section-heading">My <span>Skills</span></h2>
+
+    <div class="skill-container">
+        <div class="skill-card">
+            <h3>HTML5</h3>
+            <p>Website Structure</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>CSS3</h3>
+            <p>Design & Styling</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>JavaScript</h3>
+            <p>Website Functionality</p>
+        </div>
+    </div>
+</section>
+
+<section class="projects section" id="projects">
+    <p class="small-title">MY RECENT WORK</p>
+    <h2 class="section-heading">My <span>Projects</span></h2>
+
+    <div class="project-container">
+        <div class="project-card">
+            <div class="project-number">01</div>
+            <h3>Calculator</h3>
+            <p>A functional calculator built using HTML, CSS and JavaScript.</p>
+            <a href="#">View Project →</a>
+        </div>
+
+        <div class="project-card">
+            <div class="project-number">02</div>
+            <h3>To-Do List</h3>
+            <p>A task management application to organize daily activities.</p>
+            <a href="#">View Project →</a>
+        </div>
+
+        <div class="project-card">
+            <div class="project-number">03</div>
+            <h3>Web Design</h3>
+            <p>A modern and responsive website interface.</p>
+            <a href="#">View Project →</a>
+        </div>
+    </div>
+</section>
+
+<section class="contact section" id="contact">
+    <p class="small-title">LET'S CONNECT</p>
+    <h2 class="section-heading">Contact <span>Me</span></h2>
+
+    <form id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p id="message"></p>
+</section>
+
+<footer>
+    <p>© 2026 Nisha. All Rights Reserved.</p>
+    <p>Designed & Developed by Nisha</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
